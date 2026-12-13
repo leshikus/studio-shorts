@@ -1,0 +1,6 @@
+sources/
+drafts/
+*.mp4
+*.env
+*.json
+__pycache__/
